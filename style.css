@@ -81,3 +81,16 @@ footer {
     text-align: center;
     padding: 12px;
 }
+
+/* Profile photo in circular shape */
+
+.profile-photo {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid white;
+    display: block;
+    margin: 0 auto 15px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
